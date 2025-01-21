@@ -2,11 +2,11 @@
 
 **Project Name:** Imagine Quest Learning (IQ-Learning)
 
-**Team members:**
-Olivia Jia, 300215786, ojia091@uottawa.ca ; \
-Jaiden Clee, 300174453, jclee058@uottawa.ca ; \
-Ethan Tang, 300231965, etang072@uottawa.ca ; \
-Jiayi Ma, 300263220, jma144@uottawa.ca ;
+**Team members:**\
+Olivia Jia, 300215786, ojia091@uottawa.ca ; (Developer) \
+Jaiden Clee, 300174453, jclee058@uottawa.ca (Project Manager/Developer); \
+Ethan Tang, 300231965, etang072@uottawa.ca ; (Developer) \
+Jiayi Ma, 300263220, jma144@uottawa.ca (Developer);
 
 **Customer:**
 Johanne A. Séguin, Mathematics teacher at Collège catholique Samuel-Genest, seguijoh@gmail.com 
