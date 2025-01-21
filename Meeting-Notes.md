@@ -64,7 +64,7 @@ Will all the games have both english and french in the database or is it the cas
 
 # Jan 20th Meeting 
 
-## 30 mins: Meeting old team
+**30 mins: Meeting old team**
 
 **Overview**
 * Haris Vohra, Ash, Raymond Moreau & Taha
@@ -92,7 +92,7 @@ Will all the games have both english and french in the database or is it the cas
   * Website template and then linked each page to the boxes
   * Wiki is deeper in the repo structure
 
-## 1 hour: Requirement Illicitation (prepared questions)
+**1 hour: Requirement Illicitation (prepared questions)**
 
 **1. How similar to ClassCraft would you like the platform to be? What are the differences and similarities? (maybe ask about UI?)**
 - Wants the application to be fairly similar to ClassCraft but with less work for teachers to do when setting up quests.
@@ -140,4 +140,4 @@ Will all the games have both english and french in the database or is it the cas
 > 3. Review games from previous groups and play around with Unity 
 >    She is really okay with us using this week to "learn" (not expecting any "deliverables" for next Monday)
 
-## Next Meeting: Monday, January 27th @ 6:30pm
+**Next Meeting: Monday, January 27th @ 6:30pm**
