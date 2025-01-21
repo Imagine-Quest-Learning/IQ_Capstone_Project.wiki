@@ -60,3 +60,84 @@ Will all the games have both english and french in the database or is it the cas
 * Evening at this time would be good (6:30
 * Or tues or thurs right after schools, maybe not tuesdays
 * Junior volleyball they were gonna cancel so now she’s doing that too
+
+
+# Jan 20th Meeting 
+
+## 30 mins: Meeting old team
+
+**Overview**
+* Haris Vohra, Ash, Raymond Moreau & Taha
+* Unity 3.10, backwards compatible - 1 GB compressed file
+* Separate project/repo for each game
+* Each hosted on the website
+* Hosted on github pages first in separate repositories and then links it onto the website
+* Make sure to export the game and upload something weekly (it’s easy to not export until the end but update the repo every week) => keep exporting even if it doesn’t work
+  * We had this bug and this issue in github issues for example
+  * https://github.com/RaymondMoreau/T14_Capstone
+  * Open to answering more questions can contact
+
+**What each were working on:**
+* Ash - ecospawn on discord
+  * Medieval Math
+  * The one with the three types of opponents (three level of questions)
+  * Kill enemy sword
+
+* Raymond - .gek. on discord
+  * Expert in the linking of the website
+  * Export > file > build settings (2d has lots of scenes, click and open all of them ALL NEED TO BE THERE AND OPEN SCENE) > WebGL for online
+  * Compression has to be disabled (for HTML5)
+  * Settings on github (index.html is highest level) to be hosted on pages
+  * Each game has its own repo
+  * Website template and then linked each page to the boxes
+  * Wiki is deeper in the repo structure
+
+## 1 hour: Requirement Illicitation (prepared questions)
+
+**1. How similar to ClassCraft would you like the platform to be? What are the differences and similarities? (maybe ask about UI?)**
+- Wants the application to be fairly similar to ClassCraft but with less work for teachers to do when setting up quests.
+  - Our application should be more "premade" for teachers, with certain editable factors
+- Games should be fun!
+  - Make it not feel like homework
+  - Students like competition => fast and fun games, multiplayer (same computer would be easier - fire boy and water girl for example)
+  - Battleship like games (can only have a turn if they answer correctly)
+- Wants games to have lots of interchangeable parts (pictures and themes swap out)
+  - Explained this may be out of scope but will do research and get back to her next week.
+
+**2. Can you give us a more detailed description of our responsibilities and those of the other team, just to get more context.**
+- Other team is working on the website students will interact with
+- Our responsibility is the game and storyline development
+  - The other team will integrate our games later on (to be done without communication between the groups)
+- Wants us to incoorporate
+  - give/lose XP, hearts, money
+  - Could be future tasks
+
+**3. Should the games have a cohesive narrative or a main theme? Does it need to have a cohesive design? (Ex: Making the ship visible in each game?)**
+- Orginally she mentioned can be any order...
+- We suggested coming up with different map areas that correspond to different concepts
+  - Ex: One map area for Addition. In this area, it has associated games all with a cohesive theme based on the map location.
+  - She really liked this idea!
+  - Will continue with this at the start to gain her feedback and make sure it's what she wants.
+
+**4. How much of the process would you like to see? (see Jira or just show results)**
+- Really wants to be able to see the progress
+  - Felt like last year it was organized but she was a little out of the loop
+  - Will make a point to share the Github and Jira board with her ASAP
+
+**5. On intellectual property, are we working on an existing Github or can we create our own where you are the owner? Also, the professor and TAs will have to have access to the Github since they will need to grade our work, is that alright with you?**
+- Okay with us creating the Github (as long as we share with her!)
+- Okay if the code is shared with prof/TAs
+
+**6. Is the Wheel Spinner still a priority?**
+- For now, the website we suggested is good but will need to develop this at some point.
+- Main priority is to look at the existing games from previous team!
+
+
+> ## Actionable Items
+> 1. Find out how plausible it is to make games "skeleton" like. 
+>    Is it easy to have backgrounds, questions, etc swappable?
+> 2. Create Jira board and share with Johanne
+> 3. Review games from previous groups and play around with Unity 
+>    She is really okay with us using this week to "learn" (not expecting any "deliverables" for next Monday)
+
+## Next Meeting: Monday, January 27th @ 6:30pm
