@@ -148,8 +148,8 @@ Will all the games have both english and french in the database or is it the cas
 # Jan 27th Meeting 
 
 **Topics to Cover**
-> Review Jira board with Johanne
-> Ask for list of concepts
+> Review Jira board with Johanne \
+> Ask for list of concepts \
 > Goal for next week is to come with storylines
 
 
