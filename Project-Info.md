@@ -16,8 +16,29 @@ Imagine Quest Learning is going to be an educational gaming platform for student
 
 We will be continuing the work from a previous Capstone group and the game development will be done with Unity. So far the games are very distinct and do not relate with each other.
 
-For the first semester, our focus will be to develop story lines with associated games. As mentioned, the existing games do not connect with each other. We will use the existing games as a template to help us create new games with story lines. 
+For the first semester, our focus will be to develop storylines with associated games. As mentioned, the existing games do not connect with each other. We will use the existing games as a template to help us create new games with storylines. 
 
-During the second semester, we anticipate our focus to be adding more features to the games. Our client mentioned having XP points and hearts ("lives") which will be connected to the student's account when they log into the platform. We will focus on retrieving the account information and integrating this into our games. Additionally, we will most likely continue developing new games/story lines. 
+During the second semester, we anticipate our focus to be adding more features to the games. Our client mentioned having XP points and hearts ("lives") which will be connected to the student's account when they log into the platform. We will focus on retrieving the account information and integrating this into our games. Additionally, we will most likely continue developing new games/storylines. 
 
-Overall, our goal over the two semesters will be to develop games with story lines, based on curriculum content provided by our client. 
+Overall, our goal over the two semesters will be to develop games with storylines, based on curriculum content provided by our client. 
+
+**Key Objectives**
+1. To develop games for students that require the knowledge of Grade 7 Math Concepts
+2. To develop games that are "pre-made" and easy for teachers to use during class time.
+3. To develop games within concepts that connect to each other. In other words, creating storylines for each Math concept.
+
+**Anticipated Architecture** \
+So far, we expect each game to be a part of its own repository under this main project repo. 
+
+Each game will then we integrated into this repo. This will allow modularity. 
+
+More details will be added to this section as we move forward and collect more information from the existing work done on this project.
+
+**Legal Notes** \
+The client is okay with the main repository being owned by us, and shared with the prof/TAs, as long as it is shared with her. 
+The client does not require anyone to sign any legal documents.
+
+**Initial First Release Plans**
+1. To gain knowledge on Unity through the existing work.
+2. To each develop a simple game, nothing fancy yet.
+   2.1 We aim to have this done by our second sprint (ending on February 9th).
