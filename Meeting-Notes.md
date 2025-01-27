@@ -61,6 +61,7 @@ Will all the games have both english and french in the database or is it the cas
 * Or tues or thurs right after schools, maybe not tuesdays
 * Junior volleyball they were gonna cancel so now she’s doing that too
 
+***
 
 # Jan 20th Meeting 
 
@@ -141,3 +142,13 @@ Will all the games have both english and french in the database or is it the cas
 >    She is really okay with us using this week to "learn" (not expecting any "deliverables" for next Monday)
 
 **Next Meeting: Monday, January 27th @ 6:30pm**
+
+***
+
+# Jan 27th Meeting 
+
+**Topics to Cover**
+> Review Jira board with Johanne
+
+
+
