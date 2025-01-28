@@ -191,7 +191,10 @@ Not a priority but needs to get done at some point (task has been put in backlog
 
 > ## Actionable Items
 > 1. Start with 4 main concepts \
->    1.1 Jemma = Addition, Ethan = Subtraction, Jaiden = Multiplication, Olivia = Division
+>    Jemma = Addition \
+>    Ethan = Subtraction \
+>    Jaiden = Multiplication \
+>    Olivia = Division
 > 2. For next week:
 >    Come up with storylines for each concept \
 >    Create UI design (keep simple!) to bring to meeting and receive feedback from client.
