@@ -138,7 +138,7 @@ Will all the games have both english and french in the database or is it the cas
 > 1. Find out how plausible it is to make games "skeleton" like. 
 >    Is it easy to have backgrounds, questions, etc swappable?
 > 2. Create Jira board and share with Johanne
-> 3. Review games from previous groups and play around with Unity 
+> 3. Review games from previous groups and play around with Unity \
 >    She is really okay with us using this week to "learn" (not expecting any "deliverables" for next Monday)
 
 **Next Meeting: Monday, January 27th @ 6:30pm**
@@ -147,10 +147,57 @@ Will all the games have both english and french in the database or is it the cas
 
 # Jan 27th Meeting 
 
-**Topics to Cover**
-> Review Jira board with Johanne \
-> Ask for list of concepts \
-> Goal for next week is to come with storylines
+**Overview**
+1. Showed Johanne Jira Board 
+2. Gave an update on changing backgrounds (not plausible the way the client was thinking...)
+3. Games are allowed to use random generated numbers for Addition, Subtraction, Division, Multiplication
+   3.1 Johanne mentioned using databases for BEDMAS type questions (more about this discussion below)
+4. The boat is still the main overarching theme
+   4.1 Boat can go anywhere! Should be implemented in our UI to keep games consistent...
+
+**Types of Games Discussed**
+* For Add, Sub, Multiply, Div => fast thinking games
+  * Fast choose the numbers that go together from a list
+    * Ex: 32 choose 3 NUMBERS QUICK, here’s a list of numbers that add or multiply or … to 32. Only 2 numbers work, the others don’t work with 
+      that example
+  * Can work with positive and negative numbers for Addition and Subtraction
+  * Divisibility rules. Big number, is this a multiple of ____ yes or no, makes them think. 
+    * Concepts to play with. 
+    * We find games that we think would be interesting and fun, we see where we can adapt it to the concepts
+* Likes idea of "Escape room" type games
+* Students really enjoy story games (for questions that take longer to answer)
+  * Need some games that are based on long questions (paragraph where students need to extract info to answer question)
+
+**Note About Division**
+* Division questions should NOT produce decimals (aka no remainders)
+* Olivia had smart solution
+  * Randomly generate two numbers and multiply them. 
+  * Use the product and one of the randomly generated numbers in the question.
+  * Answer will be the unused randomly generated number.
+
+**Databases Within Games**
+* Client okay to use randomly generated numbers for Add, Sub, Multiply, Div problems
+* Client suggested using a database for long questions/BEDMAS questions/Isolate the Variable questions...
+  * Need to think about plausibility for this idea
+  * Will be difficult to integrate once different teachers are using the platform => client agreed
+    * Will teachers want to maintain a "database" to use the platform?
+* We suggested allowing certain customizable features for games where needed
+  * For ex: Configure how many variables you want in games for isolating the variable
+    * Client agreed this could work
+  * Can be implemented in the future but something to keep in mind
+
+**Wheel Spinner Update** \
+Not a priority but needs to get done at some point (task has been put in backlog for now)
+
+> ## Actionable Items
+> 1. Start with 4 main concepts \
+>    1.1 Jemma = Addition, Ethan = Subtraction, Jaiden = Multiplication, Olivia = Division
+> 2. For next week:
+>    Come up with storylines for each concept \
+>    Create UI design (keep simple!) to bring to meeting and receive feedback from client.
+
+**Next Meeting: Monday February 3rd @ 6:30PM**
+
 
 
 
