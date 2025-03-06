@@ -1,7 +1,7 @@
 # Initial Client Introductory Meeting
 
 **Client Info:**
-* Math teacher 7 and 8, second career (hates admin but loves teaching)\
+* Math teacher 7 and 8, second career (hates admin but loves teaching)
 * Wanting to start this for years, likes idea, did in classrooms, wasn’t able to put it out there. Proposed it last year, two groups so they were separated. Both loved the work they did. Some of them still want to work with us. Both groups really enjoyed it
 
 **Classcraft:**
@@ -276,6 +276,45 @@ Not a priority but needs to get done at some point (task has been put in backlog
 
 > ## Actionable Items
 > 1. Demo of games next week \
->     Basic functionality of each game should be present. \
+>     Basic functionality of each game should be present.
 
 **Next meeting in two weeks: Monday March 3rd**
+
+***
+
+# March 3rd Meeting 
+
+**Overview**
+1. Each person gave a demo of their current game progress with basic functionality present
+
+**Feedback for Jaiden**
+* Game is progressing well!
+* Functionality
+  * Able to answer multiplication questions, if correct astroid destroyed, if incorrect astroid hits shield dealing shield strength damage.
+  * Speed of astroid connected to if the previous question was answered correctly/incorrectly.
+* Client is very happy with progress
+  * Looking for more details in the animations for the next demo.
+
+**Feedback for Ethan**
+* Really likes that the students have two tasks: shooting other ships and answer subtraction questions
+* Client likes that the question "blocks" the students from playing making it harder for them
+* Functionality
+  * Ship able to spin around and fire cannons
+  * Subtraction questions pop up at random intervals, pausing the gameplay until answered correctly.
+
+**Feedback for Jemma**
+* Likes the idea so far
+* Looking for more progress in the next demo
+  * Hoping to see more of the question functionality implemented
+
+**Feedback for Olivia**
+* Liking the idea so far
+* Looking for more functionality to be implemented in the next demo
+  * Don't get stuck working on the screen size/camera size (previous group member had issues and wasted lots of time on this!)
+
+> ## Actionable Items
+> 1. Demo of almost completed games in two weeks \
+>     Games should be implemented by the next demo!
+> 2. Next meeting can be demo + feedback for minor changes the client would like to see.
+
+**Next meeting in two weeks: Monday March 17th**
