@@ -201,6 +201,59 @@ Not a priority but needs to get done at some point (task has been put in backlog
 
 **Next Meeting: Monday February 3rd @ 6:30PM**
 
+***
 
+# February 3rd Meeting 
+
+**Overview**
+1. Each person gave an overview of their storyboard 
+
+**Feedback for Jemma**
+*Peaceful land where they need to add to save friends
+*Evil people in dangerous regions
+*Link to Figma https://www.figma.com/design/uVu3QluHP2ZZrdoSrmk4KB/addition?node-id=21-36&p=f&t=tHKAYIEtex7dFddU-0
+*4 games based on this one
+*Looks great, have kids have fun and learn
+*Nintendo has great ideas but in terms of copyright, make them different enough
+*It could be interchangeable with the DB
+
+**Feedback for Ethan**
+*Could be good if that the setting is the pirate ship because that’s easy to change around
+*Trying to get to the treasure
+*Link to Figma https://www.figma.com/design/ANcquSy2Rqs9yo5T82lT50/Subtract-%26-Sail?node-id=9-330&t=EzzOxSMqiEazZXea-1
+
+**Feedback for Jaiden**
+*She loves the different languages and learning
+*Going through the path through the story
+*Link to Canva https://www.canva.com/design/DAGeFSrCH0o/ViSLJB5pFGA5YHJlzEyJdg/edit
+*Some quicker math games, some longer where you have to think
+
+**Feedback for Olivia**
+* Division Scyllia Liar Game
+*The faster they go, the faster they can move on or the slower, the more they have to do
+*She really enjoys this
+
+**Does she like the story lines or more just the games?**
+*She wants all these games and as we make the story lines that we can send to a certain game
+*She doesn’t want it to be following a storyline too much
+*She likes Jaiden’s game with multiple games, it could be given in class or as homework
+*Most of the time, it would be better to have games that stand on their own (doesn't matter when they’re played)
+*Choose small scenarios and different games
+*Stories are made (you have that one), but when they are sent or travelling, something happens and then you have this game and then jump back (the other team has games to work on for the interlude)
+*A specific realm is good but any order
+*Order of operations games would be good too
+
+**Other Updates**
+*Code should be shared with client as well
+*Client is also busy though
+*Within the next two weeks - wants to learn with us
+*If we have important updates, let her know that it’s urgent
+*She is really impressed
+
+**Next meeting in two weeks: Monday February 17th**
+
+***
+
+# February 17th Meeting 
 
 
