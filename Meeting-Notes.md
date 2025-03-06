@@ -335,6 +335,8 @@ Not a priority but needs to get done at some point (task has been put in backlog
   * Notifies subscribers when issues are created/modified/closed 
 * Move project info to main page on wiki (DONE)
 * Look into copyright/legal stuff (mainly for resume?)
+* So far code/repo looks good
+  * Is proud of the work so far considering its only semester 1 for the project :)
 
 **Notes About Upcoming Presentation**
 * 10 minute presentation
