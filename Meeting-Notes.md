@@ -261,4 +261,21 @@ Not a priority but needs to get done at some point (task has been put in backlog
 
 # February 17th Meeting 
 
+**Overview**
+1. Each person gave an overview of what they learned over the past 2 weeks
+2. Jaiden - followed flappy bird tutorial which will turn into the Astroid Destroyer Game
+3. Jemma - followed tutorials close to angry birds
+4. Ethan - followed tutorial to have a game with ship that shoots cannons while spinning
+5. Olivia - was able to put some of the info in her storyboard onto Unity 
 
+**Notes from Client**
+* Impressed with the progress so far
+  * Excited to see the progress at next meeting
+* No need to think about "escape room" type games 
+* no meeting next week (24th feb) - meet in two weeks
+
+> ## Actionable Items
+> 1. Demo of games next week \
+>     Basic functionality of each game should be present. \
+
+**Next meeting in two weeks: Monday March 3rd**
