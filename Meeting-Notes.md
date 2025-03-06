@@ -318,3 +318,27 @@ Not a priority but needs to get done at some point (task has been put in backlog
 > 2. Next meeting can be demo + feedback for minor changes the client would like to see.
 
 **Next meeting in two weeks: Monday March 17th**
+
+***
+
+# CODE REVIEW MEETING March 6th
+
+**Overview**
+1. TA Omar was present to conduct the code review 
+2. Gave info about repo + upcoming presentations
+
+**Feedback from Omar**
+* Create github community
+* Create each game as a sub-repository
+* Update README/branch for each repo - give good detail about scope of repo, how to play game instructions, etc
+* Subscribe for issues if needed 
+  * Notifies subscribers when issues are created/modified/closed 
+* Move project info to main page on wiki (DONE)
+* Look into copyright/legal stuff (mainly for resume?)
+
+**Notes About Upcoming Presentation**
+* 10 minute presentation
+  * TA should email us with dates soon?!
+* Overview of project
+* Video demo of games
+* What we envision for the end product
