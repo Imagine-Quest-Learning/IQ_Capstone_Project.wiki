@@ -11,7 +11,7 @@ Include the related Github issue number at the beginning of the commit.
 
 Follow with short message about commit.
 
-_Ex: "IS1-Test Commit"_
+_Ex: "Test Commit #11"_ where the issue number is 11.
 
 # Game Organization
 
