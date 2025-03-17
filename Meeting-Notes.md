@@ -350,4 +350,35 @@ Not a priority but needs to get done at some point (task has been put in backlog
 # March 17th Meeting
 
 **Overview**
-1. 
+1. Each person gave a demo of their current game progress
+
+**Feedback for Jaiden**
+* Game is looking really good!
+* Suggestion to add levels
+  * As the levels get harder the max speed of the asteroid increases, number of questions you need to get correct increases
+  * Have levels on main menu screen, so good students don't have to play through easy stuff 
+  * Hardest level requires you to get all questions right to pass
+    * As levels go up starting shield strength decreases
+* Suggestion to have correct answer show up when student answers incorrectly
+  * After answering incorrectly asteroid can move faster towards shield
+
+**Feedback for Ethan**
+* Game looks really good!
+* Likes the suggestion for implementing levels here as well
+* Suggestion to add negative subtraction questions (ex: 1 - (-1), or 13-15)
+* Likes the idea to have the control button on the main menu screen
+
+**Feedback for Jemma**
+* Game is looking good!
+* Likes the functionality of the game so far
+* Looking for questions to continue appearing in the next iteration.
+
+**Feedback for Olivia**
+* Game is looking good!
+* Likes the visuals and the idea
+* Looking for more functionality in next meeting.
+
+> ## Actionable Items
+> 1. Complete games by next meeting (this will be a prep for our Capstone Presentation)
+
+**Next meeting: March 30th - final demo before presentations**
