@@ -1,5 +1,7 @@
 # IQ Learning Project Overview!
 
+_Please use the Sidebar Menu to navigate to our other Wiki Pages (Meeting Notes, Documentation, etc)_
+
 **Project Name:** Imagine Quest Learning (IQ-Learning)
 
 **Team members:**\
