@@ -1,4 +1,4 @@
-# Welcome to the IQ_Capstone_Project wiki!
+# IQ_Learning Project Overview!
 
 **Project Name:** Imagine Quest Learning (IQ-Learning)
 
@@ -43,7 +43,7 @@ The client does not require anyone to sign any legal documents.
 2. To each develop a simple game, nothing fancy yet.\
     2.1 We aim to have this done by our second sprint (ending on February 9th).
 
-#Summary: Semester 1
+# Summary: Semester 1
 
 **Team Member Contributions**
 
