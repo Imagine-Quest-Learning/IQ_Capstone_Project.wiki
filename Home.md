@@ -43,9 +43,27 @@ The client does not require anyone to sign any legal documents.
 2. To each develop a simple game, nothing fancy yet.\
     2.1 We aim to have this done by our second sprint (ending on February 9th).
 
-## Summary: Semester 1
+#Summary: Semester 1
 
 **Team Member Contributions**
 
+| Member        | Contributions                           | Hours Contributed Per Week |
+| ------------- |:---------------------------------------:|:--------------------------:|
+| Jaiden        | Responsible for Asteroid Destroyer Game | ~10 hours                  |
+| Ethan         | Responsible for Subtract & Sail Game    | ~10 hours                  |
+| Olivia        | Responsible for Cannon Siege Game       | ~10 hours                  |
+| Jemma         | Responsible for Division Scylla Game    | ~10 hours                  |
 
+**Did We Accomplish Our Goal This Semester** \
+We successfully accomplished what we set out to do this semester with each team member creating a Unity game with full functionality. We were able to create games for Addition, Subtraction, Multiplication, and Division with great client feedback for all of the games. We did have a slight change in system architecture about half way through the semester. Originally we had all the games in one repository, each on a separate branch. However, after meeting with TA Omar, he suggested moving them to separate repos to ensure we did not encounter errors when trying to host them on Github Pages. Considering none of our team members were familiar with Unity before starting this project, we're very proud of the work we were able to accomplish! Additionally, our client was very happy with the games we were able to produce and is excited to see what next semester brings.
+
+**Goals for Next Semester**
+1. Implement levels for the current games - requested by the client.
+2. Increase unit test code coverage for each of the games 
+   * Create a CI/CD pipeline for each game repository to run the directly tests from Github.
+3. Create new games for our client
+   * We anticipate that game development will be quicker next semester
+   * We hope to produce more than one game each over our second semester.
+4. Host the games on Github Pages
+   * With each game in its own repository, we want to host them on Github Pages so the client (and her students) can play them while the Online Platform is being developed.
 
