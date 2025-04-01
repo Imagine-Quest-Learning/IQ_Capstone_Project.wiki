@@ -385,7 +385,7 @@ Not a priority but needs to get done at some point (task has been put in backlog
 
 # March 31st Meeting
 
-**Overview**
+**Overview** \
 Last meeting of the semester. Everyone gave a demo of their working games!
 
 **Feedback for Group**
@@ -394,6 +394,6 @@ Last meeting of the semester. Everyone gave a demo of their working games!
 * Excited to see what we can come up with next semester
 
 > ## Actionable Items
-> Each team member should work on creating levels for games
+> Each team member should work on creating levels for games \
 > Not from client: work on adding documentation before grading
   
