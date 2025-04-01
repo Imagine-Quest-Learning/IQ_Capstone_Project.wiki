@@ -42,3 +42,10 @@ The client does not require anyone to sign any legal documents.
 1. To gain knowledge on Unity through the existing work.
 2. To each develop a simple game, nothing fancy yet.\
     2.1 We aim to have this done by our second sprint (ending on February 9th).
+
+## Summary: Semester 1
+
+**Team Member Contributions**
+
+
+
