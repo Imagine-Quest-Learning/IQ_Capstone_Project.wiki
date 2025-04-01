@@ -1,4 +1,4 @@
-# IQ_Learning Project Overview!
+# IQ Learning Project Overview!
 
 **Project Name:** Imagine Quest Learning (IQ-Learning)
 
