@@ -381,4 +381,19 @@ Not a priority but needs to get done at some point (task has been put in backlog
 > ## Actionable Items
 > 1. Complete games by next meeting (this will be a prep for our Capstone Presentation)
 
-**Next meeting: March 30th - final demo before presentations**
+**Next meeting: March 31st - final demo before presentations**
+
+# March 31st Meeting
+
+**Overview**
+Last meeting of the semester. Everyone gave a demo of their working games!
+
+**Feedback for Group**
+* Games are looking really good!
+* Would like for us to implement levels for the games before moving on to others.
+* Excited to see what we can come up with next semester
+
+> ## Actionable Items
+> Each team member should work on creating levels for games
+> Not from client: work on adding documentation before grading
+  
