@@ -15,6 +15,10 @@ _Ex: "Test Commit #11"_ where the issue number is 11.
 
 # Game Organization
 
-Create separate repo for each game. Use the game's repo for issue tracking (so you can commit with issue number).
+Push game development to **dev branch**
+
+Only push to main branch if you want to update the production version of game!!
 
 Do not push anything to main before talking with other group members!
+
+Use this repo for issue tracking now.
