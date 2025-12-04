@@ -15,6 +15,9 @@ Jiayi Ma, 300263220, jma144@uottawa.ca (Developer);
 **Customer:**
 Johanne A. Séguin, Mathematics teacher at Collège catholique Samuel-Genest, seguijoh@gmail.com 
 
+## Play Our Game!
+The link to our game can be found [here](https://imagine-quest-learning.github.io/IQ_Capstone_Project/)!
+
 ## Project Scope
 Imagine Quest Learning is going to be an educational gaming platform for students in elementary school studying Math. Currently, the game content will focus on Grade 7 Math (students of our client). The purpose of the platform is to integrate curriculum content with games that students can play to enhance their learning. These games will be integrated into an online platform, which we are not responsible for developing. We are solely focused on game development. 
 
