@@ -2,6 +2,8 @@
 
 _Please use the Sidebar Menu to navigate to our other Wiki Pages (Meeting Notes, Documentation, etc)_
 
+## Team & Client Info
+
 **Project Name:** Imagine Quest Learning (IQ-Learning)
 
 **Team members:**\
@@ -13,41 +15,51 @@ Jiayi Ma, 300263220, jma144@uottawa.ca (Developer);
 **Customer:**
 Johanne A. Séguin, Mathematics teacher at Collège catholique Samuel-Genest, seguijoh@gmail.com 
 
-**Project Scope:**\
+## Project Scope
 Imagine Quest Learning is going to be an educational gaming platform for students in elementary school studying Math. Currently, the game content will focus on Grade 7 Math (students of our client). The purpose of the platform is to integrate curriculum content with games that students can play to enhance their learning. These games will be integrated into an online platform, which we are not responsible for developing. We are solely focused on game development. 
 
-We will be continuing the work from a previous Capstone group and the game development will be done with Unity. The games should be distinct and do not relate with each other. More specifically, each game will cover one concept.
+We will be continuing the work from a previous Capstone group and the game development will be done with Unity. 
 
-For the first semester, our focus will be to develop storylines with associated games. As mentioned, the existing games do not connect with each other. We will use the existing games as a template to help us create new games with storylines. 
+### Winter 2025 Development (1st Semester)
+During the first semester, our focus was to develop 4 distinct games. Each team member was responsible for creating one game that related to one math operator (+,-,*,/). Each game was developed in its own repo to keep build integration simple.
 
-During the second semester, we anticipate our focus to be adding more features to the games. Our client mentioned having XP points and hearts ("lives") which will be connected to the student's account when they log into the platform. We will focus on retrieving the account information and integrating this into our games. Additionally, we will most likely continue developing new games/storylines. 
+The **old repos** can be found here:
+ * [Addition Game](https://github.com/Imagine-Quest-Learning/Addition-Game---Castle-Connon-Siege)
+ * [Subtraction Game](https://github.com/Imagine-Quest-Learning/subtract-and-sail)
+ * [Division Game](https://github.com/Imagine-Quest-Learning/division-scylla)
+ * [Multiplication Game](https://github.com/Imagine-Quest-Learning/asteroid_destroyer)
 
-Overall, our goal over the two semesters will be to develop games with storylines, based on curriculum content provided by our client. 
+### Fall 2025 Development (2nd Semester)
+At the beginning of this semester, the client requested a scope change. Instead of keeping all four games separate, she requested we integrate them into one game and keep the existing 4 games as levels. 
 
-**Key Objectives**
-1. To develop games for students that require the knowledge of Grade 7 Math Concepts
-2. To develop games that are "pre-made" and easy for teachers to use during class time.
-3. To develop games within concepts that connect to each other. In other words, creating storylines for each Math concept.
+To accommodate this scope change we focused on the following tasks:
+ * Developing a single game story-line
+ * Picking an asset theme that all elements of the game could use (for consistency)
+ * Updating each game to use the chosen asset theme
+ * Integrating all four games into one big game
 
-**Anticipated Architecture** \
-So far, we expect each game to be a part of its own repository under this main project repo. 
+Overall this semester we were able to complete all our objectives. The finished game takes place in a dungeon and the player starts in a "Main Hall" where they have the option to enter 3 rooms. Each room contains an existing game reworked to match the new asset theme. Once a player completes the room, it is closed off. Once all 3 rooms are complete, the player can move to the Boss Battle by moving to the far right end of the Main Hall. Here they complete the 4th challenge in an attempt to win the game. 
 
-Each game will be hosted on Github pages to allow the client and her students to play (until the online platform is done). 
+### Client Demo & Feedback
+On November 25th we were invited to our client's classroom to demo our finished game to her students! We received very positive feedback from both the client and her students. They also gave us a few minor details to fix which we were able to implement before our code freeze on December 2nd. 
 
-More details will be added to this section as we move forward and collect more information from the existing work done on this project.
+Overall we believe we successfully fulfilled the client's requirements and delivered a working product! The client has requested that we share our repository with her so that she can pass it off to another team next semester. 
 
-**Legal Notes** \
+### Project Architecture
+The code for this project can be found in this repository:
+ * The **main branch** contains production code
+   * We use this branch to push our Unity build code and publish it to Github pages for players to play
+ * The **dev branch** contains our development code
+   * This was our main working branch throughout the semester. 
+   * Commits to this branch also trigger our CI/CD testing pipeline which can be found under Actions in this repo.
+
+### Legal Notes
 The client is okay with the main repository being owned by us, and shared with the prof/TAs, as long as it is shared with her. 
 The client does not require anyone to sign any legal documents.
 
-**Initial First Release Plans**
-1. To gain knowledge on Unity through the existing work.
-2. To each develop a simple game, nothing fancy yet.\
-    2.1 We aim to have this done by our second sprint (ending on February 9th).
+## Work Contribution Summaries
 
-# Summary: Semester 1
-
-**Team Member Contributions**
+### Winter 2025 (1st Semester) Contributions
 
 | Member        | Contributions                           | Hours Contributed Per Week |
 | ------------- |:---------------------------------------:|:--------------------------:|
@@ -56,16 +68,13 @@ The client does not require anyone to sign any legal documents.
 | Olivia        | Responsible for Cannon Siege Game       | ~10 hours                  |
 | Jemma         | Responsible for Division Scylla Game    | ~10 hours                  |
 
-**Did We Accomplish Our Goal This Semester** \
-We successfully accomplished what we set out to do this semester with each team member creating a Unity game with full functionality. We were able to create games for Addition, Subtraction, Multiplication, and Division with great client feedback for all of the games. We did have a slight change in system architecture about half way through the semester. Originally we had all the games in one repository, each on a separate branch. However, after meeting with TA Omar, he suggested moving them to separate repos to ensure we did not encounter errors when trying to host them on Github Pages. Considering none of our team members were familiar with Unity before starting this project, we're very proud of the work we were able to accomplish! Additionally, our client was very happy with the games we were able to produce and is excited to see what next semester brings.
+### Fall 2025 (2nd Semester) Contributions
 
-**Goals for Next Semester**
-1. Implement levels for the current games - requested by the client.
-2. Increase unit test code coverage for each of the games 
-   * Create a CI/CD pipeline for each game repository to run the directly tests from Github.
-3. Create new games for our client
-   * We anticipate that game development will be quicker next semester
-   * We hope to produce more than one game each over our second semester.
-4. Host the games on Github Pages
-   * With each game in its own repository, we want to host them on Github Pages so the client (and her students) can play them while the Online Platform is being developed.
+| Member        | Contributions                                           | Hours Contributed Per Week |
+| ------------- |:-------------------------------------------------------:|:--------------------------:|
+| Jaiden        | Subtraction Room (Flying Bats) & CI/CD Pipeline         | ~12 hours                  |
+| Ethan         | Multiplication Room (Ghost Invasion) & Game Publication | ~12 hours                  |
+| Olivia        | Division Boss Battle & Test Cases                       | ~12 hours                  |
+| Jemma         | Addition Room (Magic Cauldron) & Starting Screen        | ~12 hours                  |
+
 
