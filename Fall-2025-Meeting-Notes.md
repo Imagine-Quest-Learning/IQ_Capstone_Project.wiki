@@ -84,6 +84,7 @@
 **Client & Student Feedback**
 * Subtraction questions may be too hard...
 * Ghost Invasion Room: Character tilting sometimes does not work
+* Division Boss battle room's timer much too long (also had a suggestion of having the boss attack the player)
 * Students liked the style and concept of the game!
 * Students were able to complete the game within 10-15 mins which our client said was perfect
   * Since she doesn't want to waste a lot of class time playing it 
